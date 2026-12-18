@@ -1,0 +1,132 @@
+{
+  "name": "咱聚合源",
+  "plugins": [
+    {
+      "id": "com.dong.hope.5x5x",
+      "name": "5x5x影院",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/5x5x.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "5x5x影院：大陆、日韩、欧美、动漫，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.avxingqiu",
+      "name": "AV星球",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/avxingqiu.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "AV星球：日本AV、国产传媒、中文字幕等，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.eporner",
+      "name": "Eporner",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/eporner.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "Eporner（dongTVBox代表源）：亚洲、日本、熟妇、4K，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.girigiri",
+      "name": "GiriGiri爱动漫",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/girigiri.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.6",
+      "description": "GiriGiri爱动漫（OK影视初忆84代表源）：日番、国漫、剧场版。"
+    },
+    {
+      "id": "com.dong.hope.hanime",
+      "name": "Hanime",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/hanime.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "Hanime（dongTVBox代表源）：里番、泡面番、3DCG，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.jable",
+      "name": "Jable",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/jable.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "Jable（dongTVBox代表源）：中文字幕、无码解放、热门影片，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.oktiyu",
+      "name": "OK体育",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/oktiyu.idjplugin?v=1.0.6",
+      "type": "live",
+      "adult": false,
+      "version": "1.0.6",
+      "description": "OK体育：足球、篮球排最前，免费公开体育直播频道。"
+    },
+    {
+      "id": "com.dong.hope.superporn",
+      "name": "SuperPorn",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/superporn.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "SuperPorn：日本、熟女、成人动漫等分类，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.xvideos",
+      "name": "XVideos",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xvideos.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "XVideos（dongTVBox代表源）：最新、熟女、亚洲等分类，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.xnxx",
+      "name": "Xnxx",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xnxx.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "Xnxx（dongTVBox代表源）：今日精选、热门、家庭、熟女，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.chinaxs",
+      "name": "中国X站精选",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/chinaxs.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "中国X站精选：国产传媒、日本AV、无码与中文字幕，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.lunlunyidianyuan",
+      "name": "乱伦伊甸园",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/lunlunyidianyuan.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "乱伦伊甸园：国产精品、亚洲有码无码、人妻熟女，置顶11档在前。"
+    },
+    {
+      "id": "com.dong.hope.dbku",
+      "name": "独播库",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/dbku.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.6",
+      "description": "独播库（OK影视初忆84代表源）：连续剧、电影、综艺、动漫。"
+    },
+    {
+      "id": "com.dong.hope.fengmaoav",
+      "name": "疯猫AV",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/fengmaoav.idjplugin?v=1.0.6",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.6",
+      "description": "疯猫AV：91加精、国产自拍、日韩系列等，置顶11档在前。"
+    }
+  ],
+  "cms": []
+}
