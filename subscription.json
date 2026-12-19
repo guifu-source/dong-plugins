@@ -850,10 +850,10 @@
     {
       "id": "com.dong.hope.girigiri",
       "name": "GiriGiri爱动漫",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/girigiri.idjplugin?v=1.0.9",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/girigiri.idjplugin?v=1.1.0",
       "type": "video",
       "adult": false,
-      "version": "1.0.9",
+      "version": "1.1.0",
       "description": "GiriGiri爱动漫（OK影视初忆84代表源）：日番、国漫、剧场版。"
     },
     {
@@ -868,10 +868,10 @@
     {
       "id": "com.dong.hope.dbku",
       "name": "独播库",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/dbku.idjplugin?v=1.0.9",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/dbku.idjplugin?v=1.1.0",
       "type": "video",
       "adult": false,
-      "version": "1.0.9",
+      "version": "1.1.0",
       "description": "独播库（OK影视初忆84代表源）：连续剧、电影、综艺、动漫。"
     }
   ],
