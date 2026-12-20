@@ -2,6 +2,150 @@
  "name": "咱聚合源",
  "plugins": [
   {
+   "id": "com.dong.hope.haijiaoshequ",
+   "name": "海角社区",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/haijiaoshequ.idjplugin?v=1.1.2",
+   "type": "video",
+   "adult": true,
+   "version": "1.1.2",
+   "description": "海角社区：置顶11档在前，19档分类，引流弹窗广告已过滤，完整流。"
+  },
+  {
+   "id": "com.dong.hope.haijiaoluanlun",
+   "name": "海角乱伦",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/haijiaoluanlun.idjplugin?v=1.1.2",
+   "type": "video",
+   "adult": true,
+   "version": "1.1.2",
+   "description": "海角乱伦：置顶11档在前，92档分类，引流广告已过滤；设置里填自己账号看免费帖完整版。"
+  },
+  {
+   "id": "com.dong.hope.bainian",
+   "name": "百年直播18",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/bainian.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "百年直播18，dong直播123种子频道229个"
+  },
+  {
+   "id": "com.dong.hope.banana",
+   "name": "香蕉直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/banana.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "香蕉直播，dong直播123种子频道1862个"
+  },
+  {
+   "id": "com.dong.hope.cam4",
+   "name": "Cam4直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/cam4.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "Cam4直播，dong直播123种子频道198个"
+  },
+  {
+   "id": "com.dong.hope.chaturbate",
+   "name": "Chaturbate直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/chaturbate.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "Chaturbate直播，dong直播123种子频道565个"
+  },
+  {
+   "id": "com.dong.hope.hochu",
+   "name": "霍楚直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/hochu.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "霍楚直播，dong直播123种子频道61个"
+  },
+  {
+   "id": "com.dong.hope.honghaier",
+   "name": "红孩儿直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/honghaier.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "红孩儿直播，dong直播123种子频道41个"
+  },
+  {
+   "id": "com.dong.hope.myfreecams",
+   "name": "MyFreeCams直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/myfreecams.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "MyFreeCams直播，dong直播123种子频道300个"
+  },
+  {
+   "id": "com.dong.hope.oxax",
+   "name": "OXAX直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/oxax.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "OXAX直播，dong直播123种子频道38个"
+  },
+  {
+   "id": "com.dong.hope.stripchat",
+   "name": "Stripchat直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/stripchat.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "Stripchat直播，dong直播123种子频道669个"
+  },
+  {
+   "id": "com.dong.hope.xlivetv",
+   "name": "XLiveTV直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xlivetv.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "XLiveTV直播，dong直播123种子频道53个"
+  },
+  {
+   "id": "com.dong.hope.xxxp",
+   "name": "XXXP直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xxxp.idjplugin?v=1.0.9",
+   "type": "live",
+   "adult": true,
+   "version": "1.0.9",
+   "description": "XXXP直播，dong直播123种子频道118个"
+  },
+  {
+   "id": "com.dong.hope.pandalive",
+   "name": "韩国Pandalive直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pandalive.idjplugin?v=1.1.1",
+   "type": "live",
+   "adult": true,
+   "version": "1.1.1",
+   "description": "韩国Pandalive直播：连刷、人气与19+专区主播。"
+  },
+  {
+   "id": "com.dong.hope.sezhibo",
+   "name": "色直播聚合",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/sezhibo.idjplugin?v=1.1.1",
+   "type": "live",
+   "adult": true,
+   "version": "1.1.1",
+   "description": "色直播聚合：连刷模式与多平台主播房间。"
+  },
+  {
+   "id": "com.dong.hope.yuhuo",
+   "name": "欲火聚合直播",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/yuhuo.idjplugin?v=1.1.1",
+   "type": "live",
+   "adult": true,
+   "version": "1.1.1",
+   "description": "欲火聚合直播：连刷模式与多平台主播房间。"
+  },
+  {
    "id": "com.dong.hope.155",
    "name": "一五五资源",
    "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/155.idjplugin?v=1.0.9",
@@ -749,105 +893,6 @@
    "description": "zzcartoon：置顶11档在前，站方分类93档。"
   },
   {
-   "id": "com.dong.hope.bainian",
-   "name": "百年直播18",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/bainian.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "百年直播18，dong直播123种子频道229个"
-  },
-  {
-   "id": "com.dong.hope.banana",
-   "name": "香蕉直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/banana.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "香蕉直播，dong直播123种子频道1862个"
-  },
-  {
-   "id": "com.dong.hope.cam4",
-   "name": "Cam4直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/cam4.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "Cam4直播，dong直播123种子频道198个"
-  },
-  {
-   "id": "com.dong.hope.chaturbate",
-   "name": "Chaturbate直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/chaturbate.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "Chaturbate直播，dong直播123种子频道565个"
-  },
-  {
-   "id": "com.dong.hope.hochu",
-   "name": "霍楚直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/hochu.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "霍楚直播，dong直播123种子频道61个"
-  },
-  {
-   "id": "com.dong.hope.honghaier",
-   "name": "红孩儿直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/honghaier.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "红孩儿直播，dong直播123种子频道41个"
-  },
-  {
-   "id": "com.dong.hope.myfreecams",
-   "name": "MyFreeCams直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/myfreecams.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "MyFreeCams直播，dong直播123种子频道300个"
-  },
-  {
-   "id": "com.dong.hope.oxax",
-   "name": "OXAX直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/oxax.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "OXAX直播，dong直播123种子频道38个"
-  },
-  {
-   "id": "com.dong.hope.stripchat",
-   "name": "Stripchat直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/stripchat.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "Stripchat直播，dong直播123种子频道669个"
-  },
-  {
-   "id": "com.dong.hope.xlivetv",
-   "name": "XLiveTV直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xlivetv.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "XLiveTV直播，dong直播123种子频道53个"
-  },
-  {
-   "id": "com.dong.hope.xxxp",
-   "name": "XXXP直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xxxp.idjplugin?v=1.0.9",
-   "type": "live",
-   "adult": true,
-   "version": "1.0.9",
-   "description": "XXXP直播，dong直播123种子频道118个"
-  },
-  {
    "id": "com.dong.hope.girigiri",
    "name": "GiriGiri爱动漫",
    "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/girigiri.idjplugin?v=1.1.0",
@@ -1091,15 +1136,6 @@
    "description": "觅番社动漫：最新更新、热门、2D/3D动画、同人、里番。"
   },
   {
-   "id": "com.dong.hope.pandalive",
-   "name": "韩国Pandalive直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pandalive.idjplugin?v=1.1.1",
-   "type": "live",
-   "adult": true,
-   "version": "1.1.1",
-   "description": "韩国Pandalive直播：连刷、人气与19+专区主播。"
-  },
-  {
    "id": "com.dong.hope.qimao",
    "name": "七猫短剧",
    "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/qimao.idjplugin?v=1.1.1",
@@ -1118,15 +1154,6 @@
    "description": "肉视频：国产、日本与厂牌分类，置顶11档在前。"
   },
   {
-   "id": "com.dong.hope.sezhibo",
-   "name": "色直播聚合",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/sezhibo.idjplugin?v=1.1.1",
-   "type": "live",
-   "adult": true,
-   "version": "1.1.1",
-   "description": "色直播聚合：连刷模式与多平台主播房间。"
-  },
-  {
    "id": "com.dong.hope.yeguo",
    "name": "野果短剧",
    "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/yeguo.idjplugin?v=1.1.1",
@@ -1134,15 +1161,6 @@
    "adult": true,
    "version": "1.1.1",
    "description": "野果短剧：发现、排行榜与背景/设定/主题分类。"
-  },
-  {
-   "id": "com.dong.hope.yuhuo",
-   "name": "欲火聚合直播",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/yuhuo.idjplugin?v=1.1.1",
-   "type": "live",
-   "adult": true,
-   "version": "1.1.1",
-   "description": "欲火聚合直播：连刷模式与多平台主播房间。"
   },
   {
    "id": "com.dong.hope.zhiboluping",
@@ -1197,15 +1215,6 @@
    "adult": true,
    "version": "1.1.1",
    "description": "浮生影院：置顶11档在前，分类简体中文。"
-  },
-  {
-   "id": "com.dong.hope.haijiaoshequ",
-   "name": "海角社区",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/haijiaoshequ.idjplugin?v=1.1.1",
-   "type": "video",
-   "adult": true,
-   "version": "1.1.1",
-   "description": "海角社区：置顶11档在前，分类简体中文。"
   },
   {
    "id": "com.dong.hope.huajieyingyuan",
