@@ -2171,15 +2171,6 @@
       "description": "黄瓜短剧 AI 站（hgaihub.com）：首页 TOP5 精选轮播及原生货架抽屉分类，分为精选、短剧、题材三组，各分类独立展示横向货架；支持搜索、详情和逐集播放，竖版海报按 portrait 显示。"
     },
     {
-      "id": "com.eric.idj.footballlive",
-      "name": "足球直播",
-      "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.idj.footballlive/manifest.json",
-      "type": "live",
-      "adult": false,
-      "version": "0.9.29",
-      "description": "足球直播插件：补齐西乙/德乙/意乙/荷甲/葡超/苏超/土超/比甲/澳超/希腊超球队中文名（今明两天赛程核查）。"
-    },
-    {
       "id": "com.eric.idj.tangxin",
       "name": "糖心Vlog",
       "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.idj.tangxin/manifest.json",
