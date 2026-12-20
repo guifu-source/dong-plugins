@@ -11,6 +11,24 @@
       "description": "GetAV：置顶11档+固定6档+题材407档+演员/片商/系列/番号/导演索引，女同分类与卡片过滤，详情走/api/movies接口取流全档。"
     },
     {
+      "adult": true,
+      "description": "野果视频：置顶11+合集+最新/热门/精选+站方分类+热词共44档，底线与女同过滤，免费正片、会员片标锁定。",
+      "id": "com.dong.hope.yeguo7",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/yeguo7.idjplugin?v=1.0.0",
+      "name": "🔞野果视频",
+      "type": "video",
+      "version": "1.0.0"
+    },
+    {
+      "adult": true,
+      "description": "集芳阁云搜：置顶11+合集+今日热播/更新+专区13+热词79共105档，底线与女同过滤，去重、少于5分钟删。",
+      "id": "com.dong.hope.jifangge",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/jifangge.idjplugin?v=1.0.0",
+      "name": "🔞集芳阁云搜",
+      "type": "video",
+      "version": "1.0.0"
+    },
+    {
       "id": "com.dong.hope.bainian",
       "name": "百年直播18",
       "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/bainian.idjplugin?v=1.0.9",
