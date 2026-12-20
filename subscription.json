@@ -517,10 +517,10 @@
     {
       "id": "com.dong.hope.missav",
       "name": "🔞MissAV",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/missav.idjplugin?v=1.1.1",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/missav.idjplugin?v=1.1.2",
       "type": "video",
       "adult": true,
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "MissAV：置顶11档+导航36档共47档，女优/排行/类型/发行商索引下钻，女同与底线分类卡片过滤，无码流出保留，镜像media/mrst.one/watch/ooo/fans/ws/ai/live/123，取流playlist自适应+720/1080档。"
     },
     {
@@ -760,10 +760,10 @@
     {
       "id": "com.dong.hope.xnxx",
       "name": "🔞XNXX",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xnxx.idjplugin?v=1.1.0",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xnxx.idjplugin?v=1.1.1",
       "type": "video",
       "adult": true,
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "XNXX：置顶11档+精选/热门+首页正式分类131档+女优/标签索引，共146档，女同与底线分类卡片过滤，详情HLS全档清晰度+MP4取流。"
     },
     {
@@ -850,10 +850,10 @@
     {
       "id": "com.dong.hope.yuhub",
       "name": "欲Hub",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/yuhub.idjplugin?v=1.1.0",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/yuhub.idjplugin?v=1.1.1",
       "type": "video",
       "adult": true,
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "欲Hub：分类2340档（置顶11+固定4+标签2325，女同/男同/屎尿/人妖底线删143档，博主索引77），加密接口现取钥匙，游客标签前60条、最新热门推荐关键词24条，免费片HLS直链，会员锁定不绕。"
     },
     {
