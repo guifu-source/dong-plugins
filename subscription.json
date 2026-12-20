@@ -967,10 +967,10 @@
   {
    "id": "com.dong.hope.getav",
    "name": "GetAV",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/getav.idjplugin?v=1.2.0",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/getav.idjplugin?v=1.2.1",
    "type": "video",
    "adult": true,
-   "version": "1.2.0",
+   "version": "1.2.1",
    "description": "GetAV：置顶11档+固定6档+题材408档+演员/片商/系列/番号/导演索引，详情走/api/movies接口取流全档。"
   },
   {
