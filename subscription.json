@@ -967,11 +967,11 @@
   {
    "id": "com.dong.hope.getav",
    "name": "GetAV",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/getav.idjplugin?v=1.1.1",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/getav.idjplugin?v=1.2.0",
    "type": "video",
    "adult": true,
-   "version": "1.1.1",
-   "description": "GetAV：分类、搜索、详情与播放。"
+   "version": "1.2.0",
+   "description": "GetAV：置顶11档+固定6档+题材408档+演员/片商/系列/番号/导演索引，详情走/api/movies接口取流全档。"
   },
   {
    "id": "com.dong.hope.haosetv",
