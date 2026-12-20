@@ -29,6 +29,33 @@
       "version": "1.0.0"
     },
     {
+      "id": "com.dong.hope.homemoviestube",
+      "name": "🔞HomeMoviesTube家庭录像",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/homemoviestube.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "HomeMoviesTube家庭录像：置顶13档（妈妈到高潮）+合集+排序5+频道28+热门标签51共98档，底线与男同/屎尿/人妖/女同过滤，少于5分钟删，全站免费完整播放。"
+    },
+    {
+      "id": "com.dong.hope.erome",
+      "name": "🔞EroMe家庭录像",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/erome.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "EroMe家庭录像：置顶13档（妈妈到高潮）+合集+热门/最新+男女/动漫专区+搜索分类130共148档，底线与男同/屎尿/人妖/女同过滤，相册视频作集数，全站免费完整播放。"
+    },
+    {
+      "id": "com.dong.hope.thisvid",
+      "name": "🔞ThisVid家庭录像",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/thisvid.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "ThisVid家庭录像：置顶13档（妈妈到高潮）+合集+最新更新+奶奶/人妻/阿姨/继母+站方分类32共51档，底线与男同/屎尿/人妖/女同过滤，私人视频直接过滤不标锁定，公开视频免费完整播放。"
+    },
+    {
       "id": "com.dong.hope.bainian",
       "name": "百年直播18",
       "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/bainian.idjplugin?v=1.0.9",
