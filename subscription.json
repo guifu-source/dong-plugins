@@ -2,6 +2,15 @@
  "name": "咱聚合源",
  "plugins": [
   {
+   "id": "com.dong.hope.hongguo",
+   "name": "红果短剧",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/hongguo.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": false,
+   "version": "1.0.0",
+   "description": "红果短剧：推荐、真人短剧、漫剧、AI短剧；免费集360p直链播放，后续集数请在红果官方观看。"
+  },
+  {
    "id": "com.dong.hope.haijiaoshequ",
    "name": "海角社区",
    "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/haijiaoshequ.idjplugin?v=1.1.2",
