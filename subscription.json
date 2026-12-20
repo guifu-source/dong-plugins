@@ -850,11 +850,11 @@
     {
       "id": "com.dong.hope.yuhub",
       "name": "欲Hub",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/yuhub.idjplugin?v=1.0.9",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/yuhub.idjplugin?v=1.1.0",
       "type": "video",
       "adult": true,
-      "version": "1.0.9",
-      "description": "欲Hub：国产、欧美等标签分类，置顶11档在前。"
+      "version": "1.1.0",
+      "description": "欲Hub：分类2340档（置顶11+固定4+标签2325，女同/男同/屎尿/人妖底线删143档，博主索引77），加密接口现取钥匙，游客标签前60条、最新热门推荐关键词24条，免费片HLS直链，会员锁定不绕。"
     },
     {
       "id": "com.dong.hope.yutu",
