@@ -517,10 +517,10 @@
     {
       "id": "com.dong.hope.missav",
       "name": "🔞MissAV",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/missav.idjplugin?v=1.1.0",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/missav.idjplugin?v=1.1.1",
       "type": "video",
       "adult": true,
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "MissAV：置顶11档+导航36档共47档，女优/排行/类型/发行商索引下钻，女同与底线分类卡片过滤，无码流出保留，镜像media/mrst.one/watch/ooo/fans/ws/ai/live/123，取流playlist自适应+720/1080档。"
     },
     {
@@ -787,10 +787,10 @@
     {
       "id": "com.dong.hope.xvideos",
       "name": "XVIDEOS",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xvideos.idjplugin?v=1.1.0",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xvideos.idjplugin?v=1.1.1",
       "type": "video",
       "adult": true,
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "XVIDEOS：置顶11档+最新/最佳/动漫/日本/中国/韩国/无码+站导航32档+女优/频道/标签索引共53档，底线档已删、卡片过滤，详情取流HLS/MP4全档。"
     },
     {
