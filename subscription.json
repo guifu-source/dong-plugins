@@ -2349,6 +2349,24 @@
       "adult": true,
       "version": "1.0.0",
       "description": "漫蛙漫画（fuwbm.cc / manwaup.cc 镜像）：最近更新、分类筛选、榜单、搜索、章节阅读。章节图片由 App 原生 AES-128-CBC 解密。"
+    },
+    {
+      "adult": true,
+      "description": "潮流AV：中文字幕/有码/无码/无码破解/素人/国产自拍/H动画等10档，底线与女同过滤。",
+      "id": "com.idj.ext.chaoliu",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/chaoliu.idjplugin?v=1.3.5",
+      "name": "🔞潮流AV",
+      "type": "video",
+      "version": "1.3.5"
+    },
+    {
+      "adult": true,
+      "description": "直播聚合：StripChat/CAM4/色live/SOOP/XloveCam成人直播8档，非成人电视类已去掉。",
+      "id": "com.qianyi.live-agg",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/zhibojuhe.idjplugin?v=1.1.1",
+      "name": "🔞直播聚合",
+      "type": "video",
+      "version": "1.1.1"
     }
   ],
   "cms": []
