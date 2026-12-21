@@ -21,12 +21,12 @@
   },
   {
    "adult": true,
-   "description": "集芳阁云搜：置顶11+合集+今日热播/更新+专区13+热词79共105档，底线与女同过滤，去重、少于5分钟删。",
+   "description": "集芳阁云搜：置顶13+合集+今日热播/更新+专区13+热词77共106档，全部落今日更新，底线与女同过滤，去重、少于5分钟删。",
    "id": "com.dong.hope.jifangge",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/jifangge.idjplugin?v=1.0.0",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/jifangge.idjplugin?v=1.0.1",
    "name": "🔞集芳阁云搜",
    "type": "video",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   {
    "id": "com.dong.hope.homemoviestube",
@@ -517,11 +517,11 @@
   {
    "id": "com.dong.hope.lunlunyidianyuan",
    "name": "乱伦伊甸园",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/lunlunyidianyuan.idjplugin?v=1.0.9",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/lunlunyidianyuan.idjplugin?v=1.0.10",
    "type": "video",
    "adult": true,
-   "version": "1.0.9",
-   "description": "乱伦伊甸园：国产精品、亚洲有码无码、人妻熟女，置顶11档在前。"
+   "version": "1.0.10",
+   "description": "乱伦伊甸园：置顶11档+国产精品、国产传媒、亚洲有码无码、人妻熟女等11档共22档，真标题真封面，底线与女同过滤。"
   },
   {
    "id": "com.dong.hope.magicmovies",
@@ -760,11 +760,11 @@
   {
    "id": "com.dong.hope.wanwu",
    "name": "玩物社区",
-   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/wanwu.idjplugin?v=1.0.9",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/wanwu.idjplugin?v=1.0.10",
    "type": "video",
    "adult": true,
-   "version": "1.0.9",
-   "description": "玩物社区：最近更新、热门、调教等分类，置顶11档在前。"
+   "version": "1.0.10",
+   "description": "玩物社区：置顶11档在前，最近更新、热门、调教等分类，封面解密显示，底线与女同过滤，少于5分钟删。"
   },
   {
    "id": "com.dong.hope.watchmygf",
