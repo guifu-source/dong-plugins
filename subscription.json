@@ -2623,11 +2623,11 @@
     {
       "id": "com.dong.hope.8kyingku",
       "name": "🔞8K影库",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/8kyingku.idjplugin?v=1.0.0",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/8kyingku.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
-      "description": "8K影库：置顶13档+合集+最新/演员/片商索引+站方视频分类共315档（图集小说11档不进视频插件），底线与女同过滤，少于5分钟删。"
+      "version": "1.0.1",
+      "description": "8K影库：置顶13档+合集+最新/演员/片商索引+站方视频分类共312档（全站323档，图漫4+小说7共11档不进视频插件），底线与女同、吃瓜大瓜过滤，少于5分钟删。"
     },
     {
       "id": "com.dong.hope.mitao",
