@@ -3028,10 +3028,10 @@
     {
       "id": "com.dong.hope.ai4k",
       "name": "🔞4K.AI短剧",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/ai4k.idjplugin?v=1.0.0",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/ai4k.idjplugin?v=1.0.1",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "4K.AI短剧：置顶13档+合集+AI短剧/剧情等共66档，免费完整播，底线与女同过滤。"
     }
   ],
