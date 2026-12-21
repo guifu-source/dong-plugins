@@ -3042,6 +3042,24 @@
       "adult": true,
       "version": "1.0.0",
       "description": "小汤圆短剧：置顶13档+合集+国产自拍/AI短剧/日本无码/欧美/主播共19档，免费完整播，底线与女同过滤。"
+    },
+    {
+      "id": "com.dong.hope.aihi",
+      "name": "🔞AIHI短剧",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/aihi.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "AIHI短剧：置顶13档+合集+AI成人短剧/漫剧与标签共165档，详情集令牌走黄果加密通道取流，底线与女同过滤。"
+    },
+    {
+      "id": "com.dong.hope.aiwu",
+      "name": "🔞AI污短剧",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/aiwu.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "AI污短剧：置顶13档+合集+AI成人短剧/漫剧与标签共165档，详情集令牌走黄果加密通道取流，底线与女同过滤。"
     }
   ],
   "cms": []
