@@ -2970,6 +2970,33 @@
    "adult": true,
    "version": "1.0.0",
    "description": "PetiteSpinners：置顶13档+合集+分类/标签/频道/女优索引共995档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "adult": true,
+   "description": "PlayPorn：置顶13档+合集+分类/标签/频道/女优索引共5278档，底线与女同过滤，少于5分钟删，免费完整播放。",
+   "id": "com.dong.hope.playporn",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/playporn.idjplugin?v=1.0.0",
+   "name": "🔞PlayPorn",
+   "type": "video",
+   "version": "1.0.0"
+  },
+  {
+   "adult": true,
+   "description": "LaidHub：置顶13档+合集+分类/标签/频道/女优索引共7395档，底线与女同过滤，少于5分钟删，免费完整播放。",
+   "id": "com.dong.hope.laidhub",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/laidhub.idjplugin?v=1.0.0",
+   "name": "🔞LaidHub",
+   "type": "video",
+   "version": "1.0.0"
+  },
+  {
+   "adult": true,
+   "description": "TXXX：置顶13档+合集+分类/标签/频道/女优索引共22453档，底线与女同过滤，少于5分钟删，免费完整播放。",
+   "id": "com.dong.hope.txxx",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/txxx.idjplugin?v=1.0.0",
+   "name": "🔞TXXX",
+   "type": "video",
+   "version": "1.0.0"
   }
  ],
  "cms": []
