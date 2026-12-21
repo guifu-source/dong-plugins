@@ -58,11 +58,11 @@
     {
       "id": "com.dong.hope.8kyingku",
       "name": "🔞8K影库",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/8kyingku.idjplugin?v=1.0.2",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/8kyingku.idjplugin?v=1.0.3",
       "type": "video",
       "adult": true,
-      "version": "1.0.2",
-      "description": "8K影库：置顶13档+合集（合集/岳母离线种子先出）+最新/演员/片商索引+站方视频分类共327档（全站338档，图漫4+小说7共11档不进视频插件），底线与女同、吃瓜大瓜、轮奸监控过滤，少于5分钟删。"
+      "version": "1.0.3",
+      "description": "8K影库：置顶13档+合集（合集/岳母离线种子先出）+最新/演员/片商索引+站方视频分类共327档（全站338档，图漫4+小说7共11档不进视频插件），同剧多集合并一卡、详情选集按集号排序，底线与女同、吃瓜大瓜、轮奸监控过滤，少于5分钟删。"
     },
     {
       "id": "com.dong.hope.bainian",
