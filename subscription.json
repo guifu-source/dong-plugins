@@ -65,6 +65,42 @@
       "description": "8K影库：置顶13档+合集（合集/岳母离线种子先出）+最新/演员/片商索引+站方视频分类共327档（全站338档，图漫4+小说7共11档不进视频插件），同剧多集合并一卡（标题尾附数字如弱点36、~N、-N、共N集卡并入等，至少2个不同集号才并、同名无集号合并编集、单集孤卡不动、番号不并）、详情选集按集号排序，底线与女同、吃瓜大瓜、轮奸监控过滤，少于5分钟删。"
     },
     {
+      "id": "com.dong.hope.hobbyporn",
+      "name": "🔞真实素人·HobbyPorn",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/hobbyporn.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "真实素人HobbyPorn：置顶13档+合集+分类69+标签1506+模特574共2171档，底线与女同过滤，少于5分钟删，免费完整播放。"
+    },
+    {
+      "id": "com.dong.hope.eroprofile",
+      "name": "🔞真实素人·EroProfile",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/eroprofile.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "真实素人EroProfile：置顶13档+合集+最新+热门本周/本月/全部+素人等23档共41档，底线与女同过滤，少于5分钟删，免费完整播放。"
+    },
+    {
+      "id": "com.dong.hope.youramateurporn",
+      "name": "🔞真实素人·YourAmateurPorn",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/youramateurporn.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "真实素人YourAmateurPorn：置顶13档+合集+频道125+标签22332共22471档，底线与女同过滤，少于5分钟删，免费完整播放。"
+    },
+    {
+      "id": "com.dong.hope.oumeijuhe",
+      "name": "🔞欧美聚合",
+      "description": "欧美聚合：置顶13档+合集+7采集源欧美分类9档共23档，咱过滤（底线女同男同屎尿人妖萝莉学生偷拍未成年强奸换脸黑料删，乱伦妈妈熟女放回），少于5分钟删。",
+      "version": "1.0.1",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/oumeijuhe.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true
+    },
+    {
       "id": "com.dong.hope.bainian",
       "name": "百年直播18",
       "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/bainian.idjplugin?v=1.0.9",
@@ -3060,42 +3096,6 @@
       "adult": true,
       "version": "1.0.0",
       "description": "AI污短剧：置顶13档+合集+AI成人短剧/漫剧与标签共165档，详情集令牌走黄果加密通道取流，底线与女同过滤。"
-    },
-    {
-      "id": "com.dong.hope.hobbyporn",
-      "name": "🔞真实素人·HobbyPorn",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/hobbyporn.idjplugin?v=1.0.0",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.0",
-      "description": "真实素人HobbyPorn：置顶13档+合集+站方分类69档+标签1506档共1597档，底线与女同过滤，少于5分钟删，免费完整播放。"
-    },
-    {
-      "id": "com.dong.hope.eroprofile",
-      "name": "🔞真实素人·EroProfile",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/eroprofile.idjplugin?v=1.0.0",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.0",
-      "description": "真实素人EroProfile：置顶13档+合集+站方素人等23档共39档，底线与女同过滤，少于5分钟删，免费完整播放。"
-    },
-    {
-      "id": "com.dong.hope.youramateurporn",
-      "name": "🔞真实素人·YourAmateurPorn",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/youramateurporn.idjplugin?v=1.0.0",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.0",
-      "description": "真实素人YourAmateurPorn：置顶13档+合集+站方频道125档共139档，底线与女同过滤，少于5分钟删，免费完整播放。"
-    },
-    {
-      "id": "com.dong.hope.oumeijuhe",
-      "name": "🔞欧美聚合",
-      "description": "欧美聚合：置顶13档+合集（妈妈/母亲/熟女/熟妇/禁忌/乱伦/家庭/母子/岳母/内射/中出/体内射精/高潮/合集）+7采集源欧美分类共21档，咱过滤（底线女同男同屎尿人妖萝莉学生偷拍未成年强奸换脸黑料删，乱伦妈妈熟女放回），少于5分钟删。",
-      "version": "1.0.0",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/oumeijuhe.idjplugin?v=1.0.0",
-      "type": "video",
-      "adult": true
     }
   ],
   "cms": []
