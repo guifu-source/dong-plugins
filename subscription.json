@@ -589,11 +589,11 @@
     {
       "id": "com.dong.hope.okxxx",
       "name": "🔞OKXXX",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/okxxx.idjplugin?v=1.1.1",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/okxxx.idjplugin?v=1.1.2",
       "type": "video",
       "adult": true,
-      "version": "1.1.1",
-      "description": "OKXXX：置顶13档+合集在前，首页120档秒开，搜女优名/频道名/标签名直达共36195档索引（标签5782/频道968/女优29439），底线与女同过滤，少于5分钟删，英文标题翻中文，免费完整播。"
+      "version": "1.1.2",
+      "description": "OKXXX：置顶13档+合集在前，首页120档秒开，全量36195档索引（标签5782/频道968/女优29439）远程按需加载缓存、搜女优名/频道名/标签名直达，底线与女同过滤，少于5分钟删，英文标题翻中文，免费完整播。"
     },
     {
       "id": "com.dong.hope.pornhub",
@@ -2704,11 +2704,11 @@
     {
       "id": "com.dong.hope.xmoviesforyou",
       "name": "🔞XMoviesForYou",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xmoviesforyou.idjplugin?v=1.0.1",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xmoviesforyou.idjplugin?v=1.0.2",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
-      "description": "XMoviesForYou：置顶13档+合集在前，首页120档秒开，搜女优名/片商名/标签名直达共24599档索引（分类53/片商3039/女优12937/标签8570），底线与女同过滤，英文标题翻中文，免费完整播。"
+      "version": "1.0.2",
+      "description": "XMoviesForYou：置顶13档+合集在前，首页120档秒开，搜女优名/片商名/标签名现爬直达、中文词走站内搜索，底线与女同过滤，英文标题翻中文，免费完整播。"
     },
     {
       "id": "com.dong.hope.pmvhaven",
@@ -2938,11 +2938,11 @@
     {
       "id": "com.dong.hope.pornl",
       "name": "🔞PornL",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pornl.idjplugin?v=1.0.1",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pornl.idjplugin?v=1.0.2",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
-      "description": "PornL：置顶13档+合集在前，首页120档秒开，搜分类名/频道名/女优名直达共25684档索引（分类228/频道5531/女优19914），底线与女同过滤，少于5分钟删，英文标题翻中文，免费完整播。"
+      "version": "1.0.2",
+      "description": "PornL：置顶13档+合集在前，首页120档秒开，本体瘦身装得快，搜分类名直达、频道名/女优名按需拉索引直达共25684档（分类228/频道5531/女优19914），底线与女同过滤，少于5分钟删，英文标题翻中文，免费完整播。"
     },
     {
       "id": "com.dong.hope.pornxpert",
