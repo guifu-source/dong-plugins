@@ -2646,6 +2646,330 @@
    "adult": true,
    "version": "1.0.0",
    "description": "蘑菇视频：置顶13档+合集+分类/标签共1016档，只收免费片，底线与女同过滤，少于5分钟删。"
+  },
+  {
+   "id": "com.dong.hope.sxyprn",
+   "name": "🔞Sxyprn",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/sxyprn.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "Sxyprn：置顶13档+合集+分类/标签/频道/女优索引共160档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.pornsexvideo",
+   "name": "🔞PornSexVideo",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pornsexvideo.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PornSexVideo：置顶13档+合集+分类/标签/频道/女优索引共6043档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.fpoxxx",
+   "name": "🔞FpoXXX",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/fpoxxx.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "FpoXXX：置顶13档+合集+分类/标签/频道/女优索引共1864档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.porneec",
+   "name": "🔞Porneec",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/porneec.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "Porneec：置顶13档+合集+分类/标签/频道/女优索引共3415档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.porn4days",
+   "name": "🔞Porn4Days",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/porn4days.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "Porn4Days：置顶13档+合集+分类/标签/频道/女优索引共534档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.porn00",
+   "name": "🔞Porn00",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/porn00.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "Porn00：置顶13档+合集+分类/标签/频道/女优索引共6560档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.xmoviesforyou",
+   "name": "🔞XMoviesForYou",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/xmoviesforyou.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "XMoviesForYou：置顶13档+合集+分类/标签/频道/女优索引共24599档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.pmvhaven",
+   "name": "🔞PMVHaven",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pmvhaven.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PMVHaven：置顶13档+合集+分类/标签/频道/女优索引共19082档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.doeda",
+   "name": "🔞Doeda",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/doeda.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "Doeda：置顶13档+合集+分类/标签/频道/女优索引共80档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.evooli",
+   "name": "🔞Evooli",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/evooli.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "Evooli：置顶13档+合集+分类/标签/频道/女优索引共56档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.zzztube",
+   "name": "🔞ZZZTube",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/zzztube.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "ZZZTube：置顶13档+合集+分类/标签/频道/女优索引共17632档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.redporn",
+   "name": "🔞RedPorn",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/redporn.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "RedPorn：置顶13档+合集+分类/标签/频道/女优索引共18470档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.hdporn92",
+   "name": "🔞HDporn92",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/hdporn92.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "HDporn92：置顶13档+合集+分类/标签/频道/女优索引共13137档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.pornobae",
+   "name": "🔞PornoBae",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pornobae.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PornoBae：置顶13档+合集+分类/标签/频道/女优索引共4792档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.pornzog",
+   "name": "🔞PornZog",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pornzog.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PornZog：置顶13档+合集+分类/标签/频道/女优索引共2292档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.itpornit",
+   "name": "🔞ITPornIT",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/itpornit.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "ITPornIT：置顶13档+合集+分类/标签/频道/女优索引共276档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.upornia",
+   "name": "🔞UPornia",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/upornia.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "UPornia：置顶13档+合集+分类/标签/频道/女优索引共20654档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.vxxx",
+   "name": "🔞VXXX",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/vxxx.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "VXXX：置顶13档+合集+分类/标签/频道/女优索引共15276档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.theyarehuge",
+   "name": "🔞TheyAreHuge",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/theyarehuge.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "TheyAreHuge：置顶13档+合集+分类/标签/频道/女优索引共1421档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.noodlemagazine",
+   "name": "🔞NoodleMagazine",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/noodlemagazine.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "NoodleMagazine：置顶13档+合集+分类/标签/频道/女优索引共145档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.ukdevilz",
+   "name": "🔞UKDevilz",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/ukdevilz.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "UKDevilz：置顶13档+合集+分类/标签/频道/女优索引共145档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.solopornoitaliani",
+   "name": "🔞SoloPornoItaliani",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/solopornoitaliani.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "SoloPornoItaliani：置顶13档+合集+分类/标签/频道/女优索引共292档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.anyporn",
+   "name": "🔞AnyPorn",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/anyporn.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "AnyPorn：置顶13档+合集+分类/标签/频道/女优索引共258档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.damplips",
+   "name": "🔞DampLips",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/damplips.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "DampLips：置顶13档+合集+分类/标签/频道/女优索引共36档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.baddiehub",
+   "name": "🔞BaddieHub",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/baddiehub.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "BaddieHub：置顶13档+合集+分类/标签/频道/女优索引共137档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.pervertslut",
+   "name": "🔞PervertSlut",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pervertslut.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PervertSlut：置顶13档+合集+分类/标签/频道/女优索引共41档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.netfapx",
+   "name": "🔞Netfapx",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/netfapx.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "Netfapx：置顶13档+合集+分类/标签/频道/女优索引共4993档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.pornann",
+   "name": "🔞PornAnn",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pornann.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PornAnn：置顶13档+合集+分类/标签/频道/女优索引共1339档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.3movs",
+   "name": "🔞3Movs",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/3movs.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "3Movs：置顶13档+合集+分类/标签/频道/女优索引共3268档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.pornrewind",
+   "name": "🔞PornRewind",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pornrewind.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PornRewind：置顶13档+合集+分类/标签/频道/女优索引共51902档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.ultrahorny",
+   "name": "🔞UltraHorny",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/ultrahorny.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "UltraHorny：置顶13档+合集+分类/标签/频道/女优索引共7893档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.segavideo",
+   "name": "🔞SegaVideo",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/segavideo.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "SegaVideo：置顶13档+合集+分类/标签/频道/女优索引共5551档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.pornl",
+   "name": "🔞PornL",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pornl.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PornL：置顶13档+合集+分类/标签/频道/女优索引共25684档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.pornxpert",
+   "name": "🔞PornXpert",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/pornxpert.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PornXpert：置顶13档+合集+分类/标签/频道/女优索引共9689档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.sexpebune",
+   "name": "🔞SexPeBune",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/sexpebune.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "SexPeBune：置顶13档+合集+分类/标签/频道/女优索引共1310档，底线与女同过滤，少于5分钟删，免费完整播放。"
+  },
+  {
+   "id": "com.dong.hope.petitespinners",
+   "name": "🔞PetiteSpinners",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/petitespinners.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "PetiteSpinners：置顶13档+合集+分类/标签/频道/女优索引共995档，底线与女同过滤，少于5分钟删，免费完整播放。"
   }
  ],
  "cms": []
