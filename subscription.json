@@ -56,6 +56,15 @@
       "description": "ThisVid家庭录像：置顶13档（妈妈到高潮）+合集+最新更新+奶奶/人妻/阿姨/继母+站方分类32共51档，底线与男同/屎尿/人妖/女同过滤，私人视频直接过滤不标锁定，公开视频免费完整播放。"
     },
     {
+      "id": "com.dong.hope.8kyingku",
+      "name": "🔞8K影库",
+      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/8kyingku.idjplugin?v=1.0.1",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "8K影库：置顶13档+合集+最新/演员/片商索引+站方视频分类共312档（全站323档，图漫4+小说7共11档不进视频插件），底线与女同、吃瓜大瓜过滤，少于5分钟删。"
+    },
+    {
       "id": "com.dong.hope.bainian",
       "name": "百年直播18",
       "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/bainian.idjplugin?v=1.0.9",
@@ -2619,15 +2628,6 @@
       "adult": true,
       "version": "1.0.0",
       "description": "🔞PornOne：置顶13档+合集+站方分类共480档，底线与女同过滤，少于5分钟删，标题翻中文，免费正片。"
-    },
-    {
-      "id": "com.dong.hope.8kyingku",
-      "name": "🔞8K影库",
-      "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/8kyingku.idjplugin?v=1.0.1",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.1",
-      "description": "8K影库：置顶13档+合集+最新/演员/片商索引+站方视频分类共312档（全站323档，图漫4+小说7共11档不进视频插件），底线与女同、吃瓜大瓜过滤，少于5分钟删。"
     },
     {
       "id": "com.dong.hope.mitao",
