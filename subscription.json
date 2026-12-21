@@ -3006,6 +3006,15 @@
    "name": "🔞JustXXX",
    "type": "video",
    "version": "1.0.0"
+  },
+  {
+   "adult": true,
+   "description": "CumLouder：置顶13档+合集+分类/标签/频道/女优索引共2479档，底线与女同过滤，少于5分钟删，免费完整播放。",
+   "id": "com.dong.hope.cumlouder",
+   "manifest": "https://raw.githubusercontent.com/guifu-source/dong-plugins/main/plugins/cumlouder.idjplugin?v=1.0.0",
+   "name": "🔞CumLouder",
+   "type": "video",
+   "version": "1.0.0"
   }
  ],
  "cms": []
